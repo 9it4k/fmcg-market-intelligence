@@ -1,5 +1,3 @@
-# fmcg-market-intelligence
-FMCG sales analytics, brand performance and market intelligence using Python
 # FMCG Market Intelligence
 
 A Python-based FMCG analytics project for exploring sales performance, brand contribution and category trends.
