@@ -1,0 +1,7 @@
+date,brand,category,sales_value,units
+2026-01-01,Brand A,Beverages,15000,300
+2026-01-01,Brand B,Beverages,12000,240
+2026-01-01,Brand C,Food,18000,360
+2026-02-01,Brand A,Beverages,17000,340
+2026-02-01,Brand B,Beverages,14000,280
+2026-02-01,Brand C,Food,20000,400
